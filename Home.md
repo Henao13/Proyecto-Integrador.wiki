@@ -4,6 +4,7 @@
 
 Our product vision board is:
 
+![imagen](https://github.com/user-attachments/assets/36be5c1e-c73e-45d7-b049-e0a03c5de95a)
 
 Here are 10 prioritized requirements using the list and urgency method:
 
