@@ -22,6 +22,8 @@ Sprint 1:
 
 
 High-level diagram:
+![image](https://github.com/user-attachments/assets/d8b202b2-c503-4361-b364-1091817e5bf6)
+
 
 
 
