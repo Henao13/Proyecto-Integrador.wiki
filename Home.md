@@ -1,10 +1,9 @@
-Welcome to the VirtualParking wiki!
+Welcome to our Proyecto-Integrador wiki!
+
+Our project it's a service for vehicle owners who has to park in a location that needs to go to a physical point or machine to pay. It is called VirtualPark and is a web application that facilitates parking payment by making it virtual, either through PSE or by credit or debit card. Unlike what we see today in shopping malls and universities, in this case, no special machine is needed to make the payment. Instead, users would pay through their mobile device in a faster and more effective way.
+
+Our product vision board is:
 
 
-![Captura de pantalla 2024-08-12 161429](https://github.com/user-attachments/assets/cde81e57-e533-46ce-97ba-b8a5d35aa94e)
-
-
-![Captura de pantalla 2024-08-12 101154](https://github.com/user-attachments/assets/62bb5a9e-ba91-4ef2-ab64-5c623e04a9ff)
-
-
-
+Here are 10 prioritized requirements using the list and urgency method:
+<img width="229" alt="Captura de pantalla 2024-08-12 a la(s) 4 08 24 p  m" src="https://github.com/user-attachments/assets/5db5dc89-2e1a-4384-a231-2bd2f7bf5f8d">
