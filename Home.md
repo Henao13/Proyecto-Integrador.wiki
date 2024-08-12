@@ -9,9 +9,16 @@ Here are 10 prioritized requirements using the list and urgency method:
 
 <img width="229" alt="Captura de pantalla 2024-08-12 a la(s) 4 08 24 p  m" src="https://github.com/user-attachments/assets/5db5dc89-2e1a-4384-a231-2bd2f7bf5f8d">
 
-Our domain model is:
+Domain model:
 
 <img width="954" alt="Captura de pantalla 2024-08-12 a la(s) 4 20 14 p  m" src="https://github.com/user-attachments/assets/95c45f26-5f1f-4ff8-b40e-6b6c3924b075">
+
+Sprint 1:
+
+
+High-level diagram:
+
+<img width="579" alt="Captura de pantalla 2024-08-12 a la(s) 4 23 08 p  m" src="https://github.com/user-attachments/assets/23784bd5-2186-42ce-be5a-e2d42c2dcce4">
 
 
 
