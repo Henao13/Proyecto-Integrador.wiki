@@ -14,12 +14,16 @@ Domain model:
 
 <img width="954" alt="Captura de pantalla 2024-08-12 a la(s) 4 20 14 p  m" src="https://github.com/user-attachments/assets/95c45f26-5f1f-4ff8-b40e-6b6c3924b075">
 
+Applied workshop concepts to begin project development (initial version):
+
+<img width="579" alt="Captura de pantalla 2024-08-12 a la(s) 4 23 08 p  m" src="https://github.com/user-attachments/assets/0bcdf1f7-25ff-4056-890c-62c920fb765c">
+
 Sprint 1:
 
 
 High-level diagram:
 
-<img width="579" alt="Captura de pantalla 2024-08-12 a la(s) 4 23 08 p  m" src="https://github.com/user-attachments/assets/23784bd5-2186-42ce-be5a-e2d42c2dcce4">
+
 
 
 
