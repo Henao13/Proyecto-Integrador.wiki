@@ -6,9 +6,13 @@ Our product vision board is:
 
 ![imagen](https://github.com/user-attachments/assets/36be5c1e-c73e-45d7-b049-e0a03c5de95a)
 
-Here are 10 prioritized requirements using the list and urgency method:
+Here are 10 prioritized requirements using the list classification and urgency technique:
 
 <img width="229" alt="Captura de pantalla 2024-08-12 a la(s) 4 08 24 p  m" src="https://github.com/user-attachments/assets/5db5dc89-2e1a-4384-a231-2bd2f7bf5f8d">
+
+The list classification consists of giving each US an order of priority, starting with 1, then 2, 3 and continuing to n, which is the total number of US.
+
+The urgency technique of relating to immediate impact, dependency of stories, and timeliness of delivery. It's divided by colors: green means a low priority so the schedule it's not important; yellow means moderately important so schedule should be two or three sprints out; orange means important so the schedule is for next sprint; and, red means critical so it must be done immediately.
 
 Domain model:
 
