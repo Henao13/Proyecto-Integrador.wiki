@@ -37,3 +37,12 @@ High-level diagram:
 
 
 
+
+
+
+
+Data Persistence
+
+![image](https://github.com/user-attachments/assets/01173c40-b4f3-4516-94c6-0a6016f7ad6a)
+
+
