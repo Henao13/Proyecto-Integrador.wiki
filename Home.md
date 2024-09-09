@@ -1,6 +1,6 @@
 # Welcome to our Proyecto-Integrador wiki!
 
-### Our project it's a service for vehicle owners who has to park in a location that needs to go to a physical point or machine to pay. It is called VirtualPark and is a web application that facilitates parking payment by making it virtual, either through PSE or by credit or debit card. Unlike what we see today in shopping malls and universities, in this case, no special machine is needed to make the payment. Instead, users would pay through their mobile device in a faster and more effective way.
+**Our project it's a service for vehicle owners who has to park in a location that needs to go to a physical point or machine to pay. It is called VirtualPark and is a web application that facilitates parking payment by making it virtual, either through PSE or by credit or debit card. Unlike what we see today in shopping malls and universities, in this case, no special machine is needed to make the payment. Instead, users would pay through their mobile device in a faster and more effective way.**
 
 Our product vision board is:
 
