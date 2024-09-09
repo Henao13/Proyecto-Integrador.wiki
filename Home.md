@@ -8,7 +8,7 @@ Our product vision board is:
 
 Here are 10 prioritized requirements using the list classification and urgency technique:
 
-<img width="229" alt="Captura de pantalla 2024-08-12 a la(s) 4 08 24 p  m" src="https://github.com/user-attachments/assets/5db5dc89-2e1a-4384-a231-2bd2f7bf5f8d">
+<img width="144" alt="Captura de pantalla 2024-09-08 a la(s) 8 35 29 p  m" src="https://github.com/user-attachments/assets/6b5ca470-41e3-4b62-8945-ce001135f42a">
 
 The list classification consists of giving each US an order of priority, starting with 1, then 2, 3 and continuing to n, which is the total number of US.
 
