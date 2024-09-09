@@ -1,1 +1,1 @@
-This proyect is made by: Marcela Londoño, Santiago Henao & Cerní
+This proyect is made by: Marcela Londoño, Santiago Henao & Ceyni Beltrán
