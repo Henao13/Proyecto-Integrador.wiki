@@ -22,27 +22,24 @@ Applied workshop concepts to begin project development (initial version):
 
 <img width="579" alt="Captura de pantalla 2024-08-12 a la(s) 4 23 08 p  m" src="https://github.com/user-attachments/assets/0bcdf1f7-25ff-4056-890c-62c920fb765c">
 
-Sprint 1:
-
+## Sprint 1:
 
 High-level diagram:
 
-
-
-
 ![image](https://github.com/user-attachments/assets/d8b202b2-c503-4361-b364-1091817e5bf6)
-
-
-
-
-
-
-
-
-
 
 Data Persistence
 
 ![image](https://github.com/user-attachments/assets/01173c40-b4f3-4516-94c6-0a6016f7ad6a)
+
+## Sprint 2: 
+
+Component diagram: 
+
+![Diagrama_Componentes](https://github.com/user-attachments/assets/6d66f456-190c-4c80-ad52-63d895fb7186)
+
+Deployment diagram: 
+
+![Diagrama_Despliegue](https://github.com/user-attachments/assets/e0edd33d-535e-49f8-bac5-81149f4e42d9)
 
 
