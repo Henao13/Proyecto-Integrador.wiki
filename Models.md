@@ -16,7 +16,7 @@ __________________________________________________
 ### High-level diagram.
 
 ![image](https://github.com/user-attachments/assets/79e77d26-a399-41f9-b530-dbcd9dce93e0)
-![image](https://github.com/user-attachments/assets/1ff20510-8e5d-4719-887c-6c3275a4f72f)
+![image](https://github.com/user-attachments/assets/dd34c60e-0281-47f4-9034-3e7ef52a6bd5)
 
 __________________________________________________
 ### Component diagram.
