@@ -40,6 +40,5 @@ Component diagram:
 
 Deployment diagram: 
 
-![Diagrama_Despliegue](https://github.com/user-attachments/assets/e0edd33d-535e-49f8-bac5-81149f4e42d9)
 
 
