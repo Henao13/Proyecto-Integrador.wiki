@@ -36,6 +36,7 @@ Component diagram:
 
 Deployment diagram: 
 
+![Deployment diagram](https://github.com/user-attachments/assets/8423ec7d-0fd6-4ce4-aab8-84fe3a26177e)
 
 Data model:
 
