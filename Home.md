@@ -28,10 +28,6 @@ High-level diagram:
 
 ![image](https://github.com/user-attachments/assets/d8b202b2-c503-4361-b364-1091817e5bf6)
 
-Data Persistence
-
-![image](https://github.com/user-attachments/assets/01173c40-b4f3-4516-94c6-0a6016f7ad6a)
-
 ## Sprint 2: 
 
 Component diagram: 
@@ -39,6 +35,11 @@ Component diagram:
 ![Diagrama_Componentes](https://github.com/user-attachments/assets/6d66f456-190c-4c80-ad52-63d895fb7186)
 
 Deployment diagram: 
+
+
+Data model:
+
+![Data model](https://github.com/user-attachments/assets/e081aaff-0ea3-42c1-bda0-d3d370688a66)
 
 
 
